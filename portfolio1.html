@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | RAKOTOARISOA Nandrianina</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Configuration de la police personnalisée */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Transitions douces pour le changement de couleur */
+        * {
+            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+        }
+        /* Animation d'apparition */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Appliquer des délais d'animation */
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+    </style>
+    <script>
+        // Configuration du mode sombre de Tailwind
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-200 antialiased">
+
+    <!-- Header -->
+    <header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-sky-600 dark:text-sky-400">N.R.</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#accueil" class="hover:text-sky-600 dark:hover:text-sky-400 font-medium">Accueil</a>
+                <a href="#competences" class="hover:text-sky-600 dark:hover:text-sky-400 font-medium">Compétences</a>
+                <a href="#projets" class="hover:text-sky-600 dark:hover:text-sky-400 font-medium">Projets</a>
+                <a href="#contact" class="hover:text-sky-600 dark:hover:text-sky-400 font-medium">Contact</a>
+            </nav>
+            <div class="flex items-center">
+                <button id="theme-toggle" type="button" class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none rounded-lg text-sm p-2.5">
+                    <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.707.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-24">
+        <!-- Section Accueil -->
+        <section id="accueil" class="container mx-auto px-6 py-16 md:py-24">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <p class="text-sky-600 dark:text-sky-400 font-semibold mb-2 fade-in-up">Bonjour, je suis</p>
+                    <h1 class="text-4xl md:text-6xl font-black text-slate-900 dark:text-white leading-tight fade-in-up delay-100">RAKOTOARISOA<br/>Nandrianina</h1>
+                    <p class="mt-4 text-lg md:text-xl text-slate-600 dark:text-slate-400 font-medium fade-in-up delay-200">Étudiant & Développeur Web Full-Stack</p>
+                    <p class="mt-6 max-w-xl mx-auto md:mx-0 text-slate-500 dark:text-slate-400 fade-in-up delay-300">
+                        Passionné par la création d'expériences web complètes, du front-end au back-end. Je transforme les idées en applications fonctionnelles et élégantes.
+                    </p>
+                    <div class="mt-8 flex justify-center md:justify-start gap-4 fade-in-up delay-400">
+                        <a href="#contact" class="bg-sky-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-sky-700 dark:bg-sky-500 dark:hover:bg-sky-600 transition duration-300 transform hover:scale-105 shadow-lg shadow-sky-500/20">Me Contacter</a>
+                        <a href="#projets" class="bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200 font-bold py-3 px-6 rounded-lg hover:bg-slate-300 dark:hover:bg-slate-600 transition duration-300">Mes Projets</a>
+                    </div>
+                </div>
+                <div class="flex justify-center fade-in-up delay-200">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80">
+                         <div class="absolute inset-0 bg-gradient-to-br from-sky-400 to-indigo-500 rounded-full blur-2xl opacity-60"></div>
+                         <img src="image.jpeg" alt="Photo de RAKOTOARISOA Nandrianina" class="relative w-full h-full object-cover rounded-full border-4 border-white dark:border-slate-800 shadow-xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="competences" class="bg-white dark:bg-slate-800/50 py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white">Mes Compétences Techniques</h2>
+                    <p class="mt-2 text-slate-600 dark:text-slate-400">Les outils et technologies que je maîtrise.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 max-w-4xl mx-auto">
+                    <!-- HTML -->
+                    <div class="flex flex-col items-center p-6 bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-2 transition-all duration-300">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-16 h-16" alt="HTML5 Icon"/>
+                        <p class="mt-4 font-semibold text-lg">HTML</p>
+                    </div>
+                    <!-- CSS -->
+                    <div class="flex flex-col items-center p-6 bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-2 transition-all duration-300">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-16 h-16" alt="CSS3 Icon"/>
+                        <p class="mt-4 font-semibold text-lg">CSS</p>
+                    </div>
+                    <!-- JavaScript -->
+                    <div class="flex flex-col items-center p-6 bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-2 transition-all duration-300">
+                       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="w-16 h-16" alt="JavaScript Icon"/>
+                        <p class="mt-4 font-semibold text-lg">JavaScript</p>
+                    </div>
+                    <!-- PHP -->
+                    <div class="flex flex-col items-center p-6 bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-2 transition-all duration-300">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" class="w-16 h-16" alt="PHP Icon"/>
+                        <p class="mt-4 font-semibold text-lg">PHP</p>
+                    </div>
+                    <!-- MySQL -->
+                    <div class="flex flex-col items-center p-6 bg-slate-100 dark:bg-slate-800 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-2 transition-all duration-300">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" class="w-16 h-16" alt="MySQL Icon"/>
+                        <p class="mt-4 font-semibold text-lg">MySQL</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section Projets -->
+        <section id="projets" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white">Quelques Projets</h2>
+                    <p class="mt-2 text-slate-600 dark:text-slate-400">Une sélection de mes travaux récents.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- Projet 1 -->
+                    <div class="bg-white dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/e0e7ff/374151?text=Projet+1" alt="Image du Projet 1" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-slate-900 dark:text-white">Nom du Projet 1</h3>
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">Description courte et percutante de ce projet, de ses objectifs et des défis rencontrés.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-sky-100 text-sky-800 dark:bg-sky-900/50 dark:text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">PHP</span>
+                                <span class="bg-sky-100 text-sky-800 dark:bg-sky-900/50 dark:text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">MySQL</span>
+                                <span class="bg-sky-100 text-sky-800 dark:bg-sky-900/50 dark:text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">JavaScript</span>
+                            </div>
+                             <div class="mt-5 flex gap-4">
+                                <a href="#" class="inline-flex items-center gap-2 text-sky-600 dark:text-sky-400 font-semibold hover:underline">
+                                    Voir le code <i data-lucide="github"></i>
+                                </a>
+                                <a href="concoursuniversity.infinityfreeapp.com" class="inline-flex items-center gap-2 text-sky-600 dark:text-sky-400 font-semibold hover:underline">
+                                    Démo en direct <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet  
+                    <div class="bg-white dark:bg-slate-800 rounded-xl shadow-lg overflow-hidden group">
+                        <img src="https://placehold.co/600x400/d1fae5/1f2937?text=Projet+2" alt="Image du Projet 2" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-slate-900 dark:text-white">Nom du Projet 2</h3>
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">Description de ce second projet, qui met en avant d'autres compétences, comme l'intégration d'API ou un design complexe.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-300 text-xs font-semibold px-2.5 py-1 rounded-full">HTML</span>
+                                <span class="bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-300 text-xs font-semibold px-2.5 py-1 rounded-full">CSS</span>
+                                <span class="bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-300 text-xs font-semibold px-2.5 py-1 rounded-full">API REST</span>
+                            </div>
+                            <div class="mt-5 flex gap-4">
+                                <a href="#" class="inline-flex items-center gap-2 text-green-600 dark:text-green-400 font-semibold hover:underline">
+                                    Voir le code <i data-lucide="github"></i>
+                                </a>
+                                <a href="concoursuniversity.infinityfreeapp.com" class="inline-flex items-center gap-2 text-green-600 dark:text-green-400 font-semibold hover:underline">
+                                    Démo en direct <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+-->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="bg-white dark:bg-slate-800/50 py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white">Entrons en contact</h2>
+                    <p class="mt-2 text-slate-600 dark:text-slate-400">Une question, une proposition ? Mon inbox est ouverte.</p>
+                </div>
+                <div class="max-w-xl mx-auto text-center">
+                   <p class="text-lg mb-4">Vous pouvez me joindre directement par email ou par téléphone.</p>
+                   <a href="mailto:rnandrianina11@gmail.com" class="inline-block bg-sky-600 text-white text-xl font-bold py-4 px-8 rounded-lg hover:bg-sky-700 dark:bg-sky-500 dark:hover:bg-sky-600 transition duration-300 transform hover:scale-105 shadow-lg shadow-sky-500/20 mb-6">
+                        rnandrianina11@gmail.com
+                   </a>
+                   <p class="text-slate-500 dark:text-slate-400">Ou appelez-moi au :</p>
+                   <p class="text-2xl font-bold text-slate-800 dark:text-slate-200 mt-1">038 96 370 92</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-100 dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700">
+        <div class="container mx-auto px-6 py-6 text-center text-slate-500 dark:text-slate-400">
+            <p>&copy; 2024 RAKOTOARISOA Nandrianina. Construit avec passion.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Logique pour le sélecteur de thème
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+        const htmlEl = document.documentElement;
+
+        function updateIcon() {
+            if (htmlEl.classList.contains('dark')) {
+                themeToggleLightIcon.classList.remove('hidden');
+                themeToggleDarkIcon.classList.add('hidden');
+            } else {
+                themeToggleLightIcon.classList.add('hidden');
+                themeToggleDarkIcon.classList.remove('hidden');
+            }
+        }
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+        updateIcon();
+
+        themeToggleBtn.addEventListener('click', function() {
+            htmlEl.classList.toggle('dark');
+            if (htmlEl.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+            } else {
+                localStorage.setItem('theme', 'light');
+            }
+            updateIcon();
+        });
+        
+        // Initialiser les icônes Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+
+
+
+
+
